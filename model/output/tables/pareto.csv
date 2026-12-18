@@ -1,0 +1,12 @@
+Route,Duration_min,Risk_pct,UsesCar,Pareto_all,Pareto_without_car
+R1,96,3.6316662081076507,False,False,False
+R2,58,0.5523955543183705,False,False,True
+R3,62,0.8854524441427755,False,False,False
+R4,52,0.8261821238588966,False,False,True
+R5,55,0.6294664392876975,False,False,True
+R6,28,0.006080459310933259,True,False,False
+R7,105,3.7185759725718306,False,False,False
+R8,59,0.5048287287285026,False,False,True
+R9,32,0.567850387333359,True,False,False
+R10,48,1.2672649701170158,False,False,True
+R11,27,0.005701308727896443,True,True,False

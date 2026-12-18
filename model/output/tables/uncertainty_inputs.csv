@@ -1,0 +1,34 @@
+Parameter,Key,Group,Unit,Baseline,Distribution,Source
+Prevalence rho,rho,Prevalence,-,0.00768211238628857,"Log-uniform(0.003841, 0.03841)","reported active cases x [0.5, 5] (under-ascertainment)"
+Occupancy fraction (subway),phi@subway,Occupancy,-,0.6,"Triangular(min=0.25, mode=0.6, max=1)",assumption (peak-hour load factor)
+Occupancy fraction (brt),phi@brt,Occupancy,-,0.6,"Triangular(min=0.25, mode=0.6, max=1)",assumption (peak-hour load factor)
+Occupancy fraction (bus),phi@bus,Occupancy,-,0.6,"Triangular(min=0.25, mode=0.6, max=1)",assumption (peak-hour load factor)
+Taxi: P(other seat taken),p_occ,Occupancy,-,0.3333333333333333,"Uniform(0, 1)",assumption
+Air exchange rate (subway),aer@subway,Ventilation,1/h,11.25,"Log-normal(median=11.25, sigma_ln=0.3) truncated to [5.625, 22.5]",Woodward 2021 / Shinohara 2022; +-factor 2
+Air exchange rate (brt),aer@brt,Ventilation,1/h,8.5,"Log-normal(median=8.5, sigma_ln=0.3) truncated to [4.25, 17]",Woodward 2021 / Shinohara 2022; +-factor 2
+Air exchange rate (bus),aer@bus,Ventilation,1/h,8.5,"Log-normal(median=8.5, sigma_ln=0.3) truncated to [4.25, 17]",Woodward 2021 / Shinohara 2022; +-factor 2
+Air exchange rate (car),aer@car,Ventilation,1/h,0.816,"Log-uniform(0.5, 15)",recirculation (0.816) to fresh-air mode; bounds assumed
+Quanta emission rate (subway),er@subway,Vehicle emission rate,quanta/h,0.37,"Log-uniform(0.1233, 3.7)",resting 0.37 up to speaking-level (x10); assumed
+Quanta emission rate (brt),er@brt,Vehicle emission rate,quanta/h,0.37,"Log-uniform(0.1233, 3.7)",resting 0.37 up to speaking-level (x10); assumed
+Quanta emission rate (bus),er@bus,Vehicle emission rate,quanta/h,0.37,"Log-uniform(0.1233, 3.7)",resting 0.37 up to speaking-level (x10); assumed
+Quanta emission rate (car),er@car,Vehicle emission rate,quanta/h,0.37,"Log-uniform(0.1233, 3.7)",resting 0.37 up to speaking-level (x10); assumed
+log10 viral load mean (walking),mu_cv,Viral load & dose-response (walking),log10 copies/mL,5.6,"Normal(5.6, 0.3^2) truncated to [5, 6.2]",Cortellessa 2021 +-0.6
+HID63,hid63,Viral load & dose-response (walking),RNA copies,700.0,"Log-uniform(233.3, 2100)","Cortellessa 2021 x[1/3, 3]"
+Inhalation rate (subway),ir@subway,Inhalation,m3/h,0.78,"Uniform(0.5, 1)",light activity 0.5-1.0
+Inhalation rate (brt),ir@brt,Inhalation,m3/h,0.78,"Uniform(0.5, 1)",light activity 0.5-1.0
+Inhalation rate (bus),ir@bus,Inhalation,m3/h,0.78,"Uniform(0.5, 1)",light activity 0.5-1.0
+Inhalation rate (car),ir@car,Inhalation,m3/h,0.3,"Uniform(0.24, 0.78)",sedentary 0.30; up to light 0.78
+Co-presence time tau (subway),tau@subway,Turnover & timing,min,15.0,"Triangular(min=5, mode=15, max=30)",assumption
+Inter-station time (subway),stop@subway,Turnover & timing,min,3.0,"Uniform(2, 4)",assumption (3 min nominal)
+Co-presence time tau (brt),tau@brt,Turnover & timing,min,15.0,"Triangular(min=5, mode=15, max=30)",assumption
+Inter-station time (brt),stop@brt,Turnover & timing,min,3.0,"Uniform(2, 4)",assumption (3 min nominal)
+Co-presence time tau (bus),tau@bus,Turnover & timing,min,15.0,"Triangular(min=5, mode=15, max=30)",assumption
+Inter-station time (bus),stop@bus,Turnover & timing,min,3.0,"Uniform(2, 4)",assumption (3 min nominal)
+Transfer duration,transfer_min,Turnover & timing,min,5.0,"Triangular(min=2, mode=5, max=10)",assumption
+Walking speed,v,Pedestrian encounter model,m/s,1.4,"Triangular(min=1, mode=1.4, max=1.6)",Mello 2020 +-
+Encounter multiplier,kappa,Pedestrian encounter model,-,1.12,"Uniform(0.9, 1.4)",assumed around 1.12
+Interaction distance,d_c,Pedestrian encounter model,m,1.5,"Uniform(1, 1.74)",limited by digitised range (1.748 m)
+Minimum passing distance,b_min,Pedestrian encounter model,m,0.0,"Uniform(0, 0.6)",assumption
+Large-droplet weight eta,eta,Pedestrian encounter model,-,0.001,"Equiprobable {0, 0.001, 0.01}",Cortellessa 2021 scenarios
+Pedestrian density,dens,Pedestrian encounter model,ped/m2,0.27,"Log-uniform(0.18, 0.45)",HCM LOS thresholds
+Speaking fraction of infectious pedestrian,speak,Pedestrian encounter model,-,1.0,"Uniform(0.1, 1)",1 = continuous speaking (manuscript upper bound)

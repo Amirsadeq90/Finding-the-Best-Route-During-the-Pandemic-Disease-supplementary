@@ -1,0 +1,40 @@
+\begin{table}[htbp]
+\centering
+\caption{Structural sensitivity: safest route, rank agreement with the baseline and ratio of the safest non-car route to the safest car-only route.}
+\label{tab:structural}
+\small
+\begin{tabular}{llllrrr}
+\toprule
+ID & Alternative assumption & Safest & Safest non-car & $\tau$ (all) & $\tau$ (non-car) & Ratio \\
+\midrule
+S1a & Cohort model, exact (baseline) & R11 & R8 & 1.000 & 1.000 & 88.546 \\
+S1b & Cohort model, mean-count (Poisson) form & R11 & R8 & 1.000 & 1.000 & 88.547 \\
+S1c & Persistent co-travellers (tau=T), exact binomial & R11 & R8 & 1.000 & 1.000 & 88.546 \\
+S1d & Persistent co-travellers (tau=T), mean-count 1-exp(-M rho hT) & R11 & R8 & 1.000 & 1.000 & 88.383 \\
+S1e & Cohort model with plug-in mean number of car co-travellers & R11 & R8 & 1.000 & 1.000 & 88.546 \\
+S2-5 & Co-presence time tau\_nom = 5 min & R11 & R8 & 1.000 & 1.000 & 88.546 \\
+S2-30 & Co-presence time tau\_nom = 30 min & R11 & R8 & 1.000 & 1.000 & 88.546 \\
+S2-T & No turnover (tau = T) & R11 & R8 & 1.000 & 1.000 & 88.546 \\
+S3a & Two-zone model (r\_n=1 m, air speed 0.05 m/s) & R11 & R8 & 1.000 & 1.000 & 87.946 \\
+S3b & Two-zone model, weak inter-zone mixing (0.01 m/s) & R11 & R8 & 1.000 & 1.000 & 85.680 \\
+S3c & Two-zone model, large near field (r\_n=1.5 m, 0.01 m/s) & R11 & R8 & 1.000 & 1.000 & 85.680 \\
+S3d & Close-proximity jet exposure of neighbours (10\% speaking) & R11 & R8 & 0.927 & 1.000 & 9.825 \\
+S3e & Close-proximity jet exposure (30\% speaking) & R11 & R8 & 0.927 & 1.000 & 6.377 \\
+S4a & Hazard evaluated at co-presence time h(tau) & R11 & R8 & 1.000 & 1.000 & 88.024 \\
+S4b & Steady-state hazard (upper envelope) & R11 & R8 & 1.000 & 1.000 & 26.676 \\
+S5a & Fully comonotone segment infections (lower bound, max p\_i) & R11 & R8 & 0.818 & 0.786 & 78.949 \\
+S5b & Mutually exclusive segment infections (upper bound, sum p\_i) & R11 & R8 & 1.000 & 1.000 & 88.590 \\
+S5c-0.25 & Gaussian copula between segments, r = 0.25 & R11 & R8 & 1.000 & 1.000 & 88.192 \\
+S5c-0.5 & Gaussian copula between segments, r = 0.5 & R11 & R8 & 0.964 & 1.000 & 86.752 \\
+S5c-0.75 & Gaussian copula between segments, r = 0.75 & R11 & R8 & 0.927 & 1.000 & 83.034 \\
+S5d-0.5 & Prevalence in vehicles = 0.5 x prevalence among pedestrians & R11 & R8 & 1.000 & 1.000 & 175.369 \\
+S5d-2.0 & Prevalence in vehicles = 2.0 x prevalence among pedestrians & R11 & R8 & 1.000 & 1.000 & 45.135 \\
+S5d-5.0 & Prevalence in vehicles = 5.0 x prevalence among pedestrians & R11 & R8 & 0.964 & 1.000 & 19.088 \\
+S6 & Additive composition of segment risks & R11 & R8 & 1.000 & 1.000 & 88.590 \\
+S7a & Pedestrian infector speaks 30\% of the encounter & R11 & R8 & 0.964 & 1.000 & 30.269 \\
+S7b & Pedestrian infector speaks 10\% of the encounter & R11 & R8 & 0.927 & 1.000 & 11.722 \\
+S7c & Vehicle emission at speaking level (ER\_q x10) & R11 & R8 & 0.927 & 1.000 & 10.580 \\
+S7d & Vehicle emission x10 plus close-proximity jets (30\%) & R11 & R8 & 0.927 & 1.000 & 5.020 \\
+\botrule
+\end{tabular}
+\end{table}

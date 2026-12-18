@@ -1,0 +1,133 @@
+Route,Key,Input,Group,PRCC
+R2,rho,Prevalence rho,Prevalence,0.9053224347062454
+R2,phi@subway,Occupancy fraction (subway),Occupancy,0.001552750695748487
+R2,phi@brt,Occupancy fraction (brt),Occupancy,-0.015389115831738461
+R2,phi@bus,Occupancy fraction (bus),Occupancy,0.11500438031875548
+R2,p_occ,Taxi: P(other seat taken),Occupancy,-0.012489024716389591
+R2,aer@subway,Air exchange rate (subway),Ventilation,-0.0019668486053373044
+R2,aer@brt,Air exchange rate (brt),Ventilation,-0.0017400826330543264
+R2,aer@bus,Air exchange rate (bus),Ventilation,-0.11732188211759415
+R2,aer@car,Air exchange rate (car),Ventilation,-0.018249520018845524
+R2,er@subway,Quanta emission rate (subway),Vehicle emission rate,0.011044316540756723
+R2,er@brt,Quanta emission rate (brt),Vehicle emission rate,0.020888843743352776
+R2,er@bus,Quanta emission rate (bus),Vehicle emission rate,0.44405984029723244
+R2,er@car,Quanta emission rate (car),Vehicle emission rate,-0.003910788301808482
+R2,mu_cv,log10 viral load mean (walking),Viral load & dose-response (walking),0.8313461847780852
+R2,hid63,HID63,Viral load & dose-response (walking),-0.8470578023336872
+R2,ir@subway,Inhalation rate (subway),Inhalation,0.0010237759968848717
+R2,ir@brt,Inhalation rate (brt),Inhalation,-0.016307457696166136
+R2,ir@bus,Inhalation rate (bus),Inhalation,0.09424410118451076
+R2,ir@car,Inhalation rate (car),Inhalation,0.00190551454022332
+R2,tau@subway,Co-presence time tau (subway),Turnover & timing,-0.03461543179522134
+R2,stop@subway,Inter-station time (subway),Turnover & timing,0.0034980497670329957
+R2,tau@brt,Co-presence time tau (brt),Turnover & timing,-0.017211657350737028
+R2,stop@brt,Inter-station time (brt),Turnover & timing,0.01300705606943116
+R2,tau@bus,Co-presence time tau (bus),Turnover & timing,-0.0023495610513474684
+R2,stop@bus,Inter-station time (bus),Turnover & timing,0.11168678598216847
+R2,transfer_min,Transfer duration,Turnover & timing,-0.019397563488078643
+R2,v,Walking speed,Pedestrian encounter model,-0.23030259960860058
+R2,kappa,Encounter multiplier,Pedestrian encounter model,0.031175006147039015
+R2,d_c,Interaction distance,Pedestrian encounter model,-0.04430413962975754
+R2,b_min,Minimum passing distance,Pedestrian encounter model,-0.7181480385071735
+R2,eta,Large-droplet weight eta,Pedestrian encounter model,0.12529164313870442
+R2,dens,Pedestrian density,Pedestrian encounter model,0.5687865905869035
+R2,speak,Speaking fraction of infectious pedestrian,Pedestrian encounter model,0.8154863975154975
+R8,rho,Prevalence rho,Prevalence,0.9043667853700205
+R8,phi@subway,Occupancy fraction (subway),Occupancy,0.0014319806573167685
+R8,phi@brt,Occupancy fraction (brt),Occupancy,-0.015403229090737628
+R8,phi@bus,Occupancy fraction (bus),Occupancy,0.12259116792821753
+R8,p_occ,Taxi: P(other seat taken),Occupancy,-0.012830099942395718
+R8,aer@subway,Air exchange rate (subway),Ventilation,-0.001540025494426747
+R8,aer@brt,Air exchange rate (brt),Ventilation,-0.002036161222511274
+R8,aer@bus,Air exchange rate (bus),Ventilation,-0.12338304938937533
+R8,aer@car,Air exchange rate (car),Ventilation,-0.018875846496935505
+R8,er@subway,Quanta emission rate (subway),Vehicle emission rate,0.011705820813018734
+R8,er@brt,Quanta emission rate (brt),Vehicle emission rate,0.020166621265453603
+R8,er@bus,Quanta emission rate (bus),Vehicle emission rate,0.46418834651142205
+R8,er@car,Quanta emission rate (car),Vehicle emission rate,-0.004062479619854275
+R8,mu_cv,log10 viral load mean (walking),Viral load & dose-response (walking),0.8264986013027426
+R8,hid63,HID63,Viral load & dose-response (walking),-0.8424237764335892
+R8,ir@subway,Inhalation rate (subway),Inhalation,0.0006019120367688354
+R8,ir@brt,Inhalation rate (brt),Inhalation,-0.015725178329654903
+R8,ir@bus,Inhalation rate (bus),Inhalation,0.1000533856342736
+R8,ir@car,Inhalation rate (car),Inhalation,0.002223011751877506
+R8,tau@subway,Co-presence time tau (subway),Turnover & timing,-0.034286368631344766
+R8,stop@subway,Inter-station time (subway),Turnover & timing,0.0028028648142931455
+R8,tau@brt,Co-presence time tau (brt),Turnover & timing,-0.01731047930860727
+R8,stop@brt,Inter-station time (brt),Turnover & timing,0.012729690651144515
+R8,tau@bus,Co-presence time tau (bus),Turnover & timing,-0.0024268079317969838
+R8,stop@bus,Inter-station time (bus),Turnover & timing,0.11820265646172588
+R8,transfer_min,Transfer duration,Turnover & timing,-0.01916476288472823
+R8,v,Walking speed,Pedestrian encounter model,-0.22602513830489795
+R8,kappa,Encounter multiplier,Pedestrian encounter model,0.031483542608260445
+R8,d_c,Interaction distance,Pedestrian encounter model,-0.04345798583988867
+R8,b_min,Minimum passing distance,Pedestrian encounter model,-0.7115720909197072
+R8,eta,Large-droplet weight eta,Pedestrian encounter model,0.12364989542298759
+R8,dens,Pedestrian density,Pedestrian encounter model,0.5615849165958041
+R8,speak,Speaking fraction of infectious pedestrian,Pedestrian encounter model,0.8100912582220503
+R10,rho,Prevalence rho,Prevalence,0.9097931634895255
+R10,phi@subway,Occupancy fraction (subway),Occupancy,0.031647849087984764
+R10,phi@brt,Occupancy fraction (brt),Occupancy,-0.011215500052347798
+R10,phi@bus,Occupancy fraction (bus),Occupancy,-0.011783367762788755
+R10,p_occ,Taxi: P(other seat taken),Occupancy,-0.0030322438989724278
+R10,aer@subway,Air exchange rate (subway),Ventilation,-0.015826962024906317
+R10,aer@brt,Air exchange rate (brt),Ventilation,-0.004014972696733185
+R10,aer@bus,Air exchange rate (bus),Ventilation,-0.005722966592283336
+R10,aer@car,Air exchange rate (car),Ventilation,-0.011715588887210849
+R10,er@subway,Quanta emission rate (subway),Vehicle emission rate,0.09292272977811794
+R10,er@brt,Quanta emission rate (brt),Vehicle emission rate,0.028591409133716134
+R10,er@bus,Quanta emission rate (bus),Vehicle emission rate,0.025994795888114052
+R10,er@car,Quanta emission rate (car),Vehicle emission rate,8.554806337398377e-05
+R10,mu_cv,log10 viral load mean (walking),Viral load & dose-response (walking),0.8720625454517953
+R10,hid63,HID63,Viral load & dose-response (walking),-0.8863583689664485
+R10,ir@subway,Inhalation rate (subway),Inhalation,0.029430162150381953
+R10,ir@brt,Inhalation rate (brt),Inhalation,-0.022111561117670365
+R10,ir@bus,Inhalation rate (bus),Inhalation,-0.004591181706174791
+R10,ir@car,Inhalation rate (car),Inhalation,-0.009277834271196737
+R10,tau@subway,Co-presence time tau (subway),Turnover & timing,-0.041097982199455894
+R10,stop@subway,Inter-station time (subway),Turnover & timing,0.043926489040727636
+R10,tau@brt,Co-presence time tau (brt),Turnover & timing,-0.014259036619739481
+R10,stop@brt,Inter-station time (brt),Turnover & timing,0.019952012889978766
+R10,tau@bus,Co-presence time tau (bus),Turnover & timing,0.0017983854715690846
+R10,stop@bus,Inter-station time (bus),Turnover & timing,-0.007318206248615163
+R10,transfer_min,Transfer duration,Turnover & timing,0.12292282868493812
+R10,v,Walking speed,Pedestrian encounter model,-0.23634757749475013
+R10,kappa,Encounter multiplier,Pedestrian encounter model,0.021962239608541805
+R10,d_c,Interaction distance,Pedestrian encounter model,-0.056319254216043474
+R10,b_min,Minimum passing distance,Pedestrian encounter model,-0.7770606910167869
+R10,eta,Large-droplet weight eta,Pedestrian encounter model,0.14279022525970614
+R10,dens,Pedestrian density,Pedestrian encounter model,0.6374101430665423
+R10,speak,Speaking fraction of infectious pedestrian,Pedestrian encounter model,0.8612270946260753
+R1,rho,Prevalence rho,Prevalence,0.9063005478279316
+R1,phi@subway,Occupancy fraction (subway),Occupancy,0.008173015756017313
+R1,phi@brt,Occupancy fraction (brt),Occupancy,-0.010635766986950564
+R1,phi@bus,Occupancy fraction (bus),Occupancy,-0.011032473653152634
+R1,p_occ,Taxi: P(other seat taken),Occupancy,-0.001501139784064322
+R1,aer@subway,Air exchange rate (subway),Ventilation,-0.005914101076102249
+R1,aer@brt,Air exchange rate (brt),Ventilation,-0.0038654918102591094
+R1,aer@bus,Air exchange rate (bus),Ventilation,-0.005132707451981486
+R1,aer@car,Air exchange rate (car),Ventilation,-0.0094155187015651
+R1,er@subway,Quanta emission rate (subway),Vehicle emission rate,0.0015778666421610537
+R1,er@brt,Quanta emission rate (brt),Vehicle emission rate,0.0288943468249439
+R1,er@bus,Quanta emission rate (bus),Vehicle emission rate,0.02773678456616151
+R1,er@car,Quanta emission rate (car),Vehicle emission rate,-0.0034636542405036583
+R1,mu_cv,log10 viral load mean (walking),Viral load & dose-response (walking),0.8749836260622372
+R1,hid63,HID63,Viral load & dose-response (walking),-0.8884855321080366
+R1,ir@subway,Inhalation rate (subway),Inhalation,0.00642433030106434
+R1,ir@brt,Inhalation rate (brt),Inhalation,-0.025068735340834734
+R1,ir@bus,Inhalation rate (bus),Inhalation,-0.002481474431311537
+R1,ir@car,Inhalation rate (car),Inhalation,-0.009250083302178524
+R1,tau@subway,Co-presence time tau (subway),Turnover & timing,-0.03979247693573448
+R1,stop@subway,Inter-station time (subway),Turnover & timing,0.011912013320733246
+R1,tau@brt,Co-presence time tau (brt),Turnover & timing,-0.015039120434885353
+R1,stop@brt,Inter-station time (brt),Turnover & timing,0.019473919586689547
+R1,tau@bus,Co-presence time tau (bus),Turnover & timing,0.0004612560702641419
+R1,stop@bus,Inter-station time (bus),Turnover & timing,-0.00434668551863925
+R1,transfer_min,Transfer duration,Turnover & timing,-0.02391939504559519
+R1,v,Walking speed,Pedestrian encounter model,-0.2809397235509782
+R1,kappa,Encounter multiplier,Pedestrian encounter model,0.019251020949104754
+R1,d_c,Interaction distance,Pedestrian encounter model,-0.05541630900990166
+R1,b_min,Minimum passing distance,Pedestrian encounter model,-0.7811386760946921
+R1,eta,Large-droplet weight eta,Pedestrian encounter model,0.1472077757743914
+R1,dens,Pedestrian density,Pedestrian encounter model,0.6428331513094089
+R1,speak,Speaking fraction of infectious pedestrian,Pedestrian encounter model,0.8647133362928267

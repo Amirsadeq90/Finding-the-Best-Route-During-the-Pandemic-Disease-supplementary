@@ -1,0 +1,17 @@
+Check,Passed,Detail
+P_enc(eta=0.0) = 6.26e-04,True,computed 6.2624e-04
+P_enc(eta=0.001) = 6.47e-04,True,computed 6.4732e-04
+P_enc(eta=0.01) = 8.30e-04,True,computed 8.2957e-04
+Dose integral: Gauss-Legendre vs fine trapezoid,True,4.070734e-05 vs 4.070705e-05
+h(T): closed form vs ODE of the mass balance,True,
+Proposition 1 binomial sum == closed form,True,
+Jensen: mean-count >= exact,True,
+Cohort with tau = T reduces to exact,True,
+Cohort -> mean-count for small h tau,True,
+Two-zone -> well-mixed (beta -> infinity),True,
+Multiplicative composition,True,
+Copula r->0 equals independence,True,
+Copula r->1 equals max (comonotone),True,
+Frechet bounds bracket independence,True,
+Shortest-path weights order = risk order,True,
+Solo car has zero risk,True,

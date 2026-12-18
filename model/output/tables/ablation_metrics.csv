@@ -1,0 +1,8 @@
+ID,Group,Description,Best_route,Best_changed,Kendall_tau,Spearman,Top3_preserved,Best_noncar,Kendall_noncar,BestNonCar_over_BestCarOnly,Max_abs_rel_change_pct,Median_rel_change_pct
+A0,ablation,Full model,R11,False,1.0,1.0,True,R8,0.9999999999999998,88.54611332629312,0.0,0.0
+A1,ablation,Nominal capacity instead of actual occupancy (phi = 1),R11,False,1.0,1.0,True,R8,0.9999999999999998,89.72190976111261,1.327891638209645,0.16644512496064406
+A2,ablation,Mean-count approximation instead of exact formulation,R11,False,1.0,1.0,True,R8,0.9999999999999998,88.38306072538927,0.19687468376629602,3.151337615978002e-05
+A3,ablation,No passenger turnover (tau = T),R11,False,1.0,1.0,True,R8,0.9999999999999998,88.54592007369027,0.0002182508024389266,0.0
+A4,ablation,Same air exchange rate in all vehicles,R11,False,1.0,1.0,True,R8,0.9999999999999998,174.46183814739632,49.94489495922051,0.041365255586909504
+A5,ablation,Pedestrian exposure removed,R1,True,-0.4259989772815657,-0.59361349447039,False,R1,-0.8153742483272113,0.0,100.0,-98.95601380560227
+A6,ablation,Additive route-risk aggregation,R11,False,1.0,1.0,True,R8,0.9999999999999998,88.59028714179622,0.39244175033136897,0.05968960634241613

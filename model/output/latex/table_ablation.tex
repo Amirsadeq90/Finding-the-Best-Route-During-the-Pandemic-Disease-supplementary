@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Ablation study.}
+\label{tab:ablation}
+\small
+\begin{tabular}{llllrrr}
+\toprule
+ID & Simplification & Safest & Safest non-car & $\tau$ (all) & $\tau$ (non-car) & Max $|\Delta|$ (\%) \\
+\midrule
+A0 & Full model & R11 & R8 & 1.000 & 1.000 & 0.000 \\
+A1 & Nominal capacity instead of actual occupancy (phi = 1) & R11 & R8 & 1.000 & 1.000 & 1.328 \\
+A2 & Mean-count approximation instead of exact formulation & R11 & R8 & 1.000 & 1.000 & 0.197 \\
+A3 & No passenger turnover (tau = T) & R11 & R8 & 1.000 & 1.000 & 2.18e-4 \\
+A4 & Same air exchange rate in all vehicles & R11 & R8 & 1.000 & 1.000 & 49.945 \\
+A5 & Pedestrian exposure removed & R1 & R1 & -0.426 & -0.815 & 100.000 \\
+A6 & Additive route-risk aggregation & R11 & R8 & 1.000 & 1.000 & 0.392 \\
+\botrule
+\end{tabular}
+\end{table}
